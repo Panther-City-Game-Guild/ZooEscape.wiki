@@ -1,4 +1,13 @@
 ## Coding Standards
+| Type       | Convention | Example    |
+| --------   | ---------- | -------    |
+| File names | PascalCase | ZETitle.gd |
+| Class names | PascalCase | class_name ZELevelManager |
+| Functions | camelCase | func restartRoom() -> void: |
+| Variables | camelCase | var healthPoints: int = 10 |
+| Signals | camelCase | signal inWater or signal playerExit(levelToGoTo: String) |
+| Constants | CAPS | const MAXSPEED: int = 100 |
+
 
 ## Color Palette
 ![image](https://github.com/user-attachments/assets/c7582919-3c5c-476e-8563-165368073496)
