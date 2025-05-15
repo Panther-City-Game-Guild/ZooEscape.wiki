@@ -17,7 +17,7 @@
 - If changes are made to a function, the comments should be updated to reflect the changes
 - Variables should have their type set 
 ```
-var healthPoints: int = 10 
+var healthPoints: int
 var manaPoints := 10
 ```
 - Function must define what they return or if they are void 
