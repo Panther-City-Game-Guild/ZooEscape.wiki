@@ -10,10 +10,11 @@
 | Enum Name | camelCase | enum state { THING1, THING2 } |
 | Enum Options | CAPS | enum state { THING1, THING2 } |
 
-### Spacing and Comments
+### Formatting 
 - Two blank lines between functions
 - Functions should have comments above them that describe what they do/how/when they are used
 - If changes are made to a function, the comments should be updated to reflect the changes
+- Variables should have their type set ie. var healthPoints: int = 10 or var healthPoints := 10
 
 
 ## Color Palette
