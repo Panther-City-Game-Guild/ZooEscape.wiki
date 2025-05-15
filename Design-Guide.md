@@ -23,6 +23,10 @@ var manaPoints := 10
 - Function must define what they return or if they are void 
 ```
 func restartRoom() -> void:
+    # code here
+
+func getHP() -> int:
+    return healthPoints
 ```
 
 
