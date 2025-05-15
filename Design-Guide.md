@@ -10,6 +10,11 @@
 | Enum Name | camelCase | enum state { THING1, THING2 } |
 | Enum Options | CAPS | enum state { THING1, THING2 } |
 
+### Spacing and Comments
+- Two blank lines between functions
+- Functions should have comments above them that describe what they do/how/when they are used
+- If changes are made to a function, the comments should be updated to reflect the changes
+
 
 ## Color Palette
 ![image](https://github.com/user-attachments/assets/c7582919-3c5c-476e-8563-165368073496)
