@@ -7,8 +7,8 @@
 | Variables | camelCase | var healthPoints: int = 10 |
 | Signals | camelCase | signal inWater or signal playerExit(levelToGoTo: String) |
 | Constants | CAPS | const MAXSPEED: int = 100 |
-| Enum Name | camelCase | enum Named { THING1, THING2 } |
-| Enum Options | CAPS | enum Named { THING1, THING2 } |
+| Enum Name | camelCase | enum state { THING1, THING2 } |
+| Enum Options | CAPS | enum state { THING1, THING2 } |
 
 
 ## Color Palette
