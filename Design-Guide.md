@@ -1,4 +1,5 @@
 ## Coding Standards
+### Naming
 | Type       | Convention | Example    |
 | --------   | ---------- | -------    |
 | File names | PascalCase | ZETitle.gd |
