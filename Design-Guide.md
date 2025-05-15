@@ -14,7 +14,8 @@
 - Two blank lines between functions
 - Functions should have comments above them that describe what they do/how/when they are used
 - If changes are made to a function, the comments should be updated to reflect the changes
-- Variables should have their type set ie. var healthPoints: int = 10 or var healthPoints := 10
+- Variables should have their type set ie. ```var healthPoints: int = 10 or var healthPoints := 10```
+- Funciton must define what they return or if they are void ie. ```func restartRoom() -> void:```
 
 
 ## Color Palette
