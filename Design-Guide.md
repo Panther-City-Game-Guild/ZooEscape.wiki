@@ -6,7 +6,7 @@
 | Class names | PascalCase | class_name ZELevelManager |
 | Functions | camelCase | func restartRoom() -> void: |
 | Variables | camelCase | var healthPoints: int = 10 |
-| Signals | camelCase | signal inWater or signal playerExit(levelToGoTo: String) |
+| Signals | PascalCase | signal InWater or signal PlayerExit(levelToGoTo: String) |
 | Constants | CAPS | const MAXSPEED: int = 100 |
 | Enum Name | camelCase | enum state { THING1, THING2 } |
 | Enum Options | CAPS | enum state { THING1, THING2 } |
