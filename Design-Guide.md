@@ -28,6 +28,14 @@ func restartRoom() -> void:
 func getHP() -> int:
     return healthPoints
 ```
+- Use spacing for easier readability
+```
+## Don't do this
+var healthPoints:=10+5+63
+
+## Do this
+var healthPoints := 10 + 5 + 63
+```
 
 
 ## Color Palette
