@@ -16,7 +16,7 @@
 - Functions should have comments above them that describe what they do/how/when they are used
 - If changes are made to a function, the comments should be updated to reflect the changes
 - Variables should have their type set 
--- use inferred typing when possible
+  - Use inferred typing when possible
 ```
 # DO
 var healthPoints: int
