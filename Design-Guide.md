@@ -23,6 +23,7 @@ var manaPoints := 10
 
 # DON'T
 var money : int = 9999
+var cat = "Taco"
 ```
 - Function must define what they return or if they are void 
 ```
