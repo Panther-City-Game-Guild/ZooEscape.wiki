@@ -17,11 +17,11 @@
 - If changes are made to a function, the comments should be updated to reflect the changes
 - Variables should have their type set 
 ```
-// DO
+# DO
 var healthPoints: int
 var manaPoints := 10
 
-// DON'T
+# DON'T
 var money : int = 9999
 ```
 - Function must define what they return or if they are void 
