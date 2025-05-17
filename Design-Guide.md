@@ -16,13 +16,14 @@
 - Functions should have comments above them that describe what they do/how/when they are used
 - If changes are made to a function, the comments should be updated to reflect the changes
 - Variables should have their type set 
+-- use inferred typing when possible
 ```
 # DO
 var healthPoints: int
 var manaPoints := 10
 
 # DON'T
-var money : int = 9999
+var money : int = 9999 
 var cat = "Taco"
 ```
 - Function must define what they return or if they are void 
