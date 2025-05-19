@@ -26,10 +26,11 @@ var manaPoints := 10
 var money : int = 9999 
 var cat = "Taco"
 ```
-- Function must define what they return or if they are void 
+- Functions must define what they return or if they are void (called data typing)
 ```
 func restartRoom() -> void:
     # code here
+
 
 func getHP() -> int:
     return healthPoints
