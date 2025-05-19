@@ -8,8 +8,8 @@
 | Variables | camelCase | var healthPoints: int = 10 |
 | Signals | PascalCase | signal InWater or signal PlayerExit(levelToGoTo: String) |
 | Constants | CAPS | const MAXSPEED: int = 100 |
-| Enum Name | camelCase | enum state { THING1, THING2 } |
-| Enum Options | CAPS | enum state { THING1, THING2 } |
+| Enum Name | camelCase | enum playerStates { IDLE, MOVING } |
+| Enum Options | CAPS | enum playerStates { IDLE, MOVING } |
 
 ### Formatting 
 - Two blank lines between functions
