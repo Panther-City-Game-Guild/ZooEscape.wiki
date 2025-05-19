@@ -12,6 +12,17 @@
 | Enum Options | CAPS | enum playerStates { IDLE, MOVING } |
 
 ### Formatting
+▶️  **Use spacing for easier readability**
+```
+## DO ✔️ 
+healthPoints = 10 + 5 + 63
+func myFunction(param: int, param2: int) -> void:
+
+## DO NOT ❌ 
+healthPoints=10+5+63
+func myFunction(param:int,param2:int)->void:
+```
+
 ▶️  **Variables must have their data types set**
 ```
 # DO ✔️
@@ -21,15 +32,6 @@ var healthPoints: int    # Static data typing
 # DO NOT ❌ 
 var money : int = 9999 
 var cat = "Taco"
-```
-
-▶️  **Use spacing for easier readability**
-```
-## DO ✔️ 
-healthPoints = 10 + 5 + 63
-
-## DO NOT ❌ 
-healthPoints=10+5+63
 ```
 
 ▶️  **Insert two blank lines between functions**
