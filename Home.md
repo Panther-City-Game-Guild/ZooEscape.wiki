@@ -1,5 +1,17 @@
 ## Description
 ## Controls
+### Keyboard Controls
+| Description | Key(s) |
+| -------- | -------- |
+| Movement | Up, Down, Left, Right |
+| Actions | Z |
+| Restart Level | R (press and hold) |
+| Confirm Choices on Menu(s) | Enter |
+| Close Menu(s) | Esc |
+
+### Gamepad Controls
+* This game also works with various gamepads (e.g., Xbox, PlayStation, Switch, Stadia)
+
 ## Table of Contents
 * [[Design Guide|Design-Guide]]
   * [[Coding Standards|Design-Guide#Coding-Standards]]
