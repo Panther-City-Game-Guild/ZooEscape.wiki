@@ -1,19 +1,20 @@
-## Coding Standards
-### Naming
+# Coding Standards
+## Naming
 | Type       | Convention | Example    |
 | --------   | ---------- | -------    |
 | File names | PascalCase | ZETitle.gd |
 | Class names | PascalCase | class_name ZELevelManager |
+| Nodes in the scene tree | PascalCase | NewGameBtn |
+| Signals | PascalCase | signal InWater or signal PlayerExit(levelToGoTo: String) |
 | Functions | camelCase | func restartRoom() -> void: |
 | Variables | camelCase | var healthPoints: int = 10 |
-| Signals | PascalCase | signal InWater or signal PlayerExit(levelToGoTo: String) |
+| Enum names | camelCase | enum playerStates { IDLE, MOVING } |
+| Enum options | CAPS | enum playerStates { IDLE, MOVING } |
 | Constants | CAPS | const MAXSPEED: int = 100 |
-| Enum Name | camelCase | enum playerStates { IDLE, MOVING } |
-| Enum Options | CAPS | enum playerStates { IDLE, MOVING } |
 
-### Formatting
-▶️  **Use spacing for easier readability**
-```
+## Formatting
+▶️  **Use spacing for easier readability:**
+```GDScript
 ## DO ✔️ 
 healthPoints = 10 + 5 + 63
 func myFunction(param: int, param2: int) -> void:
@@ -23,8 +24,9 @@ healthPoints=10+5+63
 func myFunction(param:int,param2:int)->void:
 ```
 
-▶️  **Variables must have their data types set**
-```
+
+▶️  **Variables must have their data types set:**
+```GDScript
 # DO ✔️
 var manaPoints := 10    # Inferred data typing (use whenever possible)
 var healthPoints: int    # Static data typing
@@ -34,25 +36,23 @@ var money : int = 9999
 var cat = "Taco"
 ```
 
-▶️  **Insert two blank lines between functions**
-
-▶️  **Functions must have comments above them that describe what they do/how/when they are used**
-```
+▶️  **Functions must have comments above them that describe what they do/how/when they are used:**
+```GDScript
 # Called if the player fails to meet the objectives or requests a restart
 func restartRoom() -> void:
     # code here
 ```
 
-▶️  **If changes are made to a function, the comments must be updated to reflect the changes**
+▶️  **If changes are made to a function, update comments to describe new purpose or functionality.**
 
-▶️  **Function parameters must be data-typed**
-```
+▶️  **Function parameters must be data-typed:**
+```GDScript
 func returnToLocation(coords: Vector2) -> void:
     # code
 ```
 
-▶️  **Functions must define the type of data they return or if they are void**
-```
+▶️  **Functions must define the type of data they return or if they are void:**
+```GDScript
 func restartRoom() -> void:
     # code here
 
@@ -61,34 +61,46 @@ func getHP() -> int:
     return healthPoints
 ```
 
+▶️  **Insert two blank lines before function descriptions for easier readability:**
+```GDScript
+# Descriptive comment for functionOne
+func functionOne() -> void:
+    pass
 
-## Color Palette
+
+# Descriptive comment for functionTwo
+func functionTwo() -> void:
+    pass
+```
+
+
+# Color Palette
 ![image](https://github.com/user-attachments/assets/c7582919-3c5c-476e-8563-165368073496)
 
 Zoo Escape uses a 17-color palette consisting of the following hexcodes:
-* 2e2c3b
-* 3e415f
-* 55607d
-* 747d88
-* 41de95
-* 2aa4aa
-* 3b77a6
+* 2E2C3B
+* 3E415F
+* 55607D
+* 747D88
+* 41DE95
+* 2AA4AA
+* 3B77A6
 * 249337
-* 56be44
-* c6de78
-* f3c220
-* c4651c
-* b54131
-* 61407a
-* 8f3da7
-* ea619d
-* c1e5ea
+* 56BE44
+* C6DE78
+* F3C220
+* C4651C
+* B54131
+* 61407A
+* 8F3DA7
+* EA619D
+* C1E5EA
 
-## Artwork
+# Artwork
 * All artwork must use the colors from the [[color palette|Design-Guide#Color-Palette]].
 * Assets intended to take one grid space in-game must be sized at 16 x 16 pixels.
-  * Exceptions may be made for creatures and characters.
+  * Exceptions may be made for creatures and characters, but prior approval must be obtained.
 
-## Fonts
+# Fonts
 
-## Sounds
+# Sounds
