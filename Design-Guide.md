@@ -11,6 +11,7 @@
 | Enum names | camelCase | enum playerStates { IDLE, MOVING } |
 | Enum options | CAPS | enum playerStates { IDLE, MOVING } |
 | Constants | CAPS | const MAXSPEED: int = 100 |
+| Comments| only use 1 #| # this is a comment |
 
 ## Formatting
 ▶️  **Use spacing for easier readability.**
