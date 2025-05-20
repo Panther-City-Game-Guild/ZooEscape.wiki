@@ -13,7 +13,7 @@
 | Constants | CAPS | const MAXSPEED: int = 100 |
 
 ## Formatting
-▶️  **Use spacing for easier readability:**
+▶️  **Use spacing for easier readability.**
 ```GDScript
 ## DO ✔️ 
 healthPoints = 10 + 5 + 63
@@ -23,9 +23,8 @@ func myFunction(param: int, param2: int) -> void:
 healthPoints=10+5+63
 func myFunction(param:int,param2:int)->void:
 ```
-
-
-▶️  **Variables must have their data types set:**
+***
+▶️  **Variables must have their data types set.**
 ```GDScript
 # DO ✔️
 var manaPoints := 10    # Inferred data typing (use whenever possible)
@@ -35,23 +34,23 @@ var healthPoints: int    # Static data typing
 var money : int = 9999 
 var cat = "Taco"
 ```
+***
+▶️  **Functions must have comments above them that describe what they do or how/when they are used.**
 
-▶️  **Functions must have comments above them that describe what they do/how/when they are used:**
+▶️  **If changes are made to a function, update comments to describe new purpose or functionality.**
 ```GDScript
 # Called if the player fails to meet the objectives or requests a restart
 func restartRoom() -> void:
     # code here
 ```
-
-▶️  **If changes are made to a function, update comments to describe new purpose or functionality.**
-
-▶️  **Function parameters must be data-typed:**
+***
+▶️  **Function parameters must be data-typed.**
 ```GDScript
 func returnToLocation(coords: Vector2) -> void:
     # code
 ```
-
-▶️  **Functions must define the type of data they return or if they are void:**
+***
+▶️  **Functions must define the type of data they return or if they are void.**
 ```GDScript
 func restartRoom() -> void:
     # code here
@@ -60,8 +59,8 @@ func restartRoom() -> void:
 func getHP() -> int:
     return healthPoints
 ```
-
-▶️  **Insert two blank lines before function descriptions for easier readability:**
+***
+▶️  **Insert two blank lines before function descriptions for easier readability.**
 ```GDScript
 # Descriptive comment for functionOne
 func functionOne() -> void:
