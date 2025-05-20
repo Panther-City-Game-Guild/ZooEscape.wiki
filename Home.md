@@ -1,4 +1,8 @@
 ## Description
+Zoo Escape is a multi-level puzzle game inspired by the classic Chip's Challenge.
+The game is written in GDScript and built using Godot game engine.
+
+
 ## Controls
 ### Keyboard Controls
 | Description | Key(s) |
@@ -11,6 +15,7 @@
 
 ### Gamepad Controls
 * This game also works with various gamepads (e.g., Xbox, PlayStation, Switch, Stadia)
+
 
 ## Table of Contents
 * [[Design Guide|Design-Guide]]
