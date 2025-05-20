@@ -1,6 +1,7 @@
 This Wiki is under development, and the format and contents will change.  Check back for updates.
 
 ### Related Links
+  * [Play Zoo Escape now!](https://pcgg.itch.io/zoo-escape)
   * [Discussion thread on Discord](https://discord.com/channels/1326670698734948504/1362971030754295958)
   * [GitHub Alerts thread on Discord](https://discord.com/channels/1326670698734948504/1362960072581578902)
 
