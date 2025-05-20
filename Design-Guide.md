@@ -15,11 +15,11 @@
 ## Formatting
 ▶️  **Use spacing for easier readability.**
 ```GDScript
-## DO ✔️ 
+# DO ✔️ 
 healthPoints = 10 + 5 + 63
 func myFunction(param: int, param2: int) -> void:
 
-## DO NOT ❌ 
+# DO NOT ❌ 
 healthPoints=10+5+63
 func myFunction(param:int,param2:int)->void:
 ```
