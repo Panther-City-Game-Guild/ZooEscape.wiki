@@ -2,6 +2,8 @@
 Zoo Escape is a multi-level puzzle game inspired by the classic Chip's Challenge.
 The game is written in GDScript and built using Godot game engine.
 
+The latest release can be played at: [https://pcgg.itch.io/zoo-escape](https://pcgg.itch.io/zoo-escape)
+
 
 ## Controls
 ### Keyboard Controls
