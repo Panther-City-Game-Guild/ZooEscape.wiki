@@ -2,7 +2,7 @@
 ## Naming
 | Type       | Convention | Example    |
 | --------   | ---------- | -------    |
-| File names | PascalCase | ZETitle.gd |
+| File names | PascalCase | `res://Scripts/Core/ZETitle.gd` |
 | Class names | PascalCase | `class_name ZELevelManager extends Node2D` |
 | Nodes in the scene tree | PascalCase | `NewGameBtn` |
 | Input action names | PascalCase | `is_action_pressed("MoveForward"):` |
