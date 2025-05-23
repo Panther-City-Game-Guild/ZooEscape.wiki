@@ -3,15 +3,16 @@
 | Type       | Convention | Example    |
 | --------   | ---------- | -------    |
 | File names | PascalCase | ZETitle.gd |
-| Class names | PascalCase | class_name ZELevelManager |
-| Nodes in the scene tree | PascalCase | NewGameBtn |
-| Signals | PascalCase | signal InWater or signal PlayerExit(levelToGoTo: String) |
-| Functions | camelCase | func restartRoom() -> void: |
-| Variables | camelCase | var healthPoints: int = 10 |
-| Enum names | camelCase | enum playerStates { IDLE, MOVING } |
-| Enum options | CAPS | enum playerStates { IDLE, MOVING } |
-| Constants | CAPS | const MAXSPEED: int = 100 |
-| Comments| only use 1 #| # this is a comment |
+| Class names | PascalCase | class_name `ZELevelManager` |
+| Nodes in the scene tree | PascalCase | `NewGameBtn` |
+| Input action names | PascalCase | `is_action_pressed("MoveForward"):` |
+| Signals | PascalCase | `signal InWater` or `signal PlayerExit(levelToGoTo: String)` |
+| Functions | camelCase | `func restartRoom() -> void:` |
+| Variables | camelCase | `var healthPoints: int = 10` |
+| Enum names | camelCase | `enum playerStates { IDLE, MOVING }` |
+| Enum options | CAPS | `enum playerStates { IDLE, MOVING }` |
+| Constants | CAPS | `const MAXSPEED := 100` |
+| Comments| only use 1 #| `# this is a comment` |
 
 ## Formatting
 ▶️  **Use spacing for easier readability.**
