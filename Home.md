@@ -18,6 +18,7 @@ The latest release can be played at: [https://pcgg.itch.io/zoo-escape](https://p
 | Toggle Settings Window | O | *none* | *none* | *none* |
 | Close Menu(s) | X, Esc, Backspace | B | Circle | A |
 * This game also works with some unlisted gamepads (e.g., Stadia)
+* A mouse can also be used to interact with menu buttons.
 
 
 ## Table of Contents
