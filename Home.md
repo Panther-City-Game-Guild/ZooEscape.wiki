@@ -10,7 +10,7 @@ The latest release can be played at: [https://pcgg.itch.io/zoo-escape](https://p
 | --- | --- | --- | --- | --- |
 | Movement | Up, Down, Left, Right *or* W, A, S, D | D-pad | D-pad | D-pad |
 | Actions | Z, Space, Enter | A | Cross | B |
-| Restart Level | R (press and hold) | RB | R1 | Right Shoulder |
+| Restart Level (press and hold) | R | RB | R1 | Right Shoulder |
 | --- | --- | --- | --- | --- |
 | Confirm Choices on Menu(s) | Enter | A | Cross | B |
 | Toggle Main Menu | Tab | Menu | Start | + |
