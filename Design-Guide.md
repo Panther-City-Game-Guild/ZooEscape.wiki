@@ -86,15 +86,15 @@ Zoo Escape uses a 17-color palette consisting of the following hexcodes:
 * 41DE95
 * 2AA4AA
 * 3B77A6
-* 249337
-* 56BE44
+* 249337 - Green
+* 56BE44 - Bright Green
 * C6DE78
 * F3C220
 * C4651C
-* B54131
-* 61407A
-* 8F3DA7
-* EA619D
+* B54131 - Red
+* 61407A - Faded Purple
+* 8F3DA7 - Purple
+* EA619D - Pink
 * C1E5EA
 
 # Artwork
