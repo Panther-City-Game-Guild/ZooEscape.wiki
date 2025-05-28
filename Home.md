@@ -9,7 +9,7 @@ The latest release can be played at: [https://pcgg.itch.io/zoo-escape](https://p
 ### Keyboard Controls
 | Description | Key(s) |
 | -------- | -------- |
-| Movement | Up, Down, Left, Right | W, A, S, D |
+| Movement | Up, Down, Left, Right -OR- W, A, S, D |
 | Actions | Z, Space, Enter |
 | Restart Level | R (press and hold) |
 | Confirm Choices on Menu(s) | Enter |
