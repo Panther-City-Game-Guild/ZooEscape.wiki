@@ -6,20 +6,18 @@ The latest release can be played at: [https://pcgg.itch.io/zoo-escape](https://p
 
 
 ## Controls
-### Keyboard Controls
-| Description | Key(s) |
-| -------- | -------- |
-| Movement | Up, Down, Left, Right *or* W, A, S, D |
-| Actions | Z, Space, Enter |
-| Restart Level | R (press and hold) |
-| Confirm Choices on Menu(s) | Enter |
-| Toggle Main Menu | Tab |
-| Toggle Password Window | P |
-| Toggle Settings Window | O |
-| Close Menu(s) | X, Esc, Backspace |
-
-### Gamepad Controls
-* This game also works with various gamepads (e.g., Xbox, PlayStation, Switch, Stadia)
+| Description | Key(s) | Xbox | Sony | Nintendo |
+| --- | --- | --- | --- | --- |
+| Movement | Up, Down, Left, Right *or* W, A, S, D | D-pad | D-pad | D-pad |
+| Actions | Z, Space, Enter | A | Cross | B |
+| Restart Level | R (press and hold) | RB | R1 | Right Shoulder |
+| --- | --- | --- | --- | --- |
+| Confirm Choices on Menu(s) | Enter | A | Cross | B |
+| Toggle Main Menu | Tab | Menu | Start | + |
+| Toggle Password Window | P | Back | Select | - |
+| Toggle Settings Window | O | *none* | *none* | *none* |
+| Close Menu(s) | X, Esc, Backspace | B | Circle | A |
+* This game also works with some unlisted gamepads (e.g., Stadia)
 
 
 ## Table of Contents
