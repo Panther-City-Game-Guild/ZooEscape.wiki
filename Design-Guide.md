@@ -76,26 +76,58 @@ func functionTwo() -> void:
 
 
 # Color Palette
-![image](https://github.com/user-attachments/assets/c7582919-3c5c-476e-8563-165368073496)
+![gamekid-deluxe-32x](https://github.com/user-attachments/assets/0261f7b8-15be-4571-af6d-aced38c4b71f)
 
-Zoo Escape uses a 17-color palette consisting of the following hexcodes:
-* 2E2C3B
-* 3E415F
-* 55607D
-* 747D88
-* 41DE95
-* 2AA4AA
-* 3B77A6
-* 249337 - Green
-* 56BE44 - Bright Green
-* C6DE78
-* F3C220 - Gold
-* C4651C - Orange
-* B54131 - Red
-* 61407A - Faded Purple
-* 8F3DA7 - Purple
-* EA619D - Pink
-* C1E5EA
+
+Zoo Escape uses a 48-color palette consisting of the following hexcodes:
+* #000000
+* #75706d
+* #c4bdb9
+* #fcfcfc
+* #9adafc
+* #1ea4fc
+* #084eff
+* #0325ab
+* #33039c
+* #4e36eb
+* #7570ff
+* #a3a8ff
+* #e7c4ff
+* #c787ff
+* #9b04e0
+* #540185
+* #66014d
+* #c20262
+* #ed588a
+* #f8a4c0
+* #ffc2b8
+* #ff8f73
+* #f83800
+* #61031f
+* #942804
+* #f06102
+* #fa9c05
+* #fadbaf
+* #ffff91
+* #fcc603
+* #a17703
+* #593a01
+* #3c5701
+* #74a802
+* #b2de02
+* #e0eb13
+* #a7fc8b
+* #5ce632
+* #02a81d
+* #01780f
+* #016137
+* #02a667
+* #6bffbc
+* #adffd8
+* #17ffff
+* #02c9c9
+* #019494
+* #024d66
 
 # Artwork
 * All artwork must use the colors from the [[color palette|Design-Guide#Color-Palette]].
