@@ -81,54 +81,12 @@ func functionTwo() -> void:
 
 
 Zoo Escape uses a 48-color palette consisting of the following hexcodes ([LINK](https://lospec.com/palette-list/gamekid-deluxe)):
-* #000000
-* #75706d
-* #c4bdb9
-* #fcfcfc
-* #9adafc
-* #1ea4fc
-* #084eff
-* #0325ab
-* #33039c
-* #4e36eb
-* #7570ff
-* #a3a8ff
-* #e7c4ff
-* #c787ff
-* #9b04e0
-* #540185
-* #66014d
-* #c20262
-* #ed588a
-* #f8a4c0
-* #ffc2b8
-* #ff8f73
-* #f83800
-* #61031f
-* #942804
-* #f06102
-* #fa9c05
-* #fadbaf
-* #ffff91
-* #fcc603
-* #a17703
-* #593a01
-* #3c5701
-* #74a802
-* #b2de02
-* #e0eb13
-* #a7fc8b
-* #5ce632
-* #02a81d
-* #01780f
-* #016137
-* #02a667
-* #6bffbc
-* #adffd8
-* #17ffff
-* #02c9c9
-* #019494
-* #024d66
+1. #000000, #75706d, #c4bdb9, #fcfcfc, #9adafc, #1ea4fc, #084eff, #0325ab
+2. #33039c, #4e36eb, #7570ff, #a3a8ff, #e7c4ff, #c787ff, #9b04e0, #540185
+3. #66014d, #c20262, #ed588a, #f8a4c0, #ffc2b8, #ff8f73, #f83800, #61031f
+4. #942804, #f06102, #fa9c05, #fadbaf, #ffff91, #fcc603, #a17703, #593a01
+5. #3c5701, #74a802, #b2de02, #e0eb13, #a7fc8b, #5ce632, #02a81d, #01780f
+6. #016137, #02a667, #6bffbc, #adffd8, #17ffff, #02c9c9, #019494, #024d66
 
 # Artwork
 * All artwork must use the colors from the [[color palette|Design-Guide#Color-Palette]].
