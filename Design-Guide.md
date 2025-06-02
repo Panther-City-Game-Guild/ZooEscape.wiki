@@ -77,6 +77,7 @@ func functionTwo() -> void:
 
 # Color Palette
 ![gamekid-deluxe-32x](https://github.com/user-attachments/assets/0261f7b8-15be-4571-af6d-aced38c4b71f)
+![ZEPalette48](https://github.com/user-attachments/assets/c959d7f8-7f59-405d-84ae-ac2d8d853c3c)
 
 
 Zoo Escape uses a 48-color palette consisting of the following hexcodes ([LINK](https://lospec.com/palette-list/gamekid-deluxe)):
