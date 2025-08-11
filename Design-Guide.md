@@ -90,7 +90,7 @@ Zoo Escape uses a 48-color palette consisting of the following hexcodes ([LINK](
 
 # Artwork
 * All artwork must use the colors from the [[color palette|Design-Guide#Color-Palette]].
-* Assets intended to take one grid space in-game must be sized at 16 x 16 pixels.
+* Assets intended to take one grid space in-game must be sized at 32 x 32 pixels.
   * Exceptions may be made for creatures and characters, but prior approval must be obtained.
 
 # Fonts
